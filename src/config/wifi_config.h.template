@@ -1,0 +1,10 @@
+// Template file for WiFi configuration
+// Copy this file and rename to wifi_config.h, then fill in your credentials
+
+#ifndef WIFI_CONFIG_H
+#define WIFI_CONFIG_H
+
+#define WIFI_SSID "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD "YOUR_WIFI_PASSWORD"
+
+#endif
